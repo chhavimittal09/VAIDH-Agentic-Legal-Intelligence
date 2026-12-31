@@ -1,7 +1,5 @@
 # VAIDH - Agentic Legal Intelligence Platform
 
-**IIT Kanpur Exploration Lab Agentic AI Assignment**
-
 VAIDH is one integrated system: an agent loop with sandboxed, permission-checked
 tools; persistent per-matter memory; RAG-based legal investigation over the
 supplied 230-record dataset; a proactive event monitor; and an evaluation lab
