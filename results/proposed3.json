@@ -1,0 +1,890 @@
+[
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-06-09"
+        },
+        "tasks": {
+          "r1": {
+            "owner": null,
+            "due": "2027-06-09",
+            "status": "open"
+          }
+        },
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537088.7359307,
+          "kind": "model",
+          "input": {
+            "prompt_len": 132
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.736014,
+          "kind": "model",
+          "input": {
+            "prompt_len": 185
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7360709,
+          "kind": "model",
+          "input": {
+            "prompt_len": 239
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7361224,
+          "kind": "model",
+          "input": {
+            "prompt_len": 293
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.736168,
+          "kind": "model",
+          "input": {
+            "prompt_len": 347
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7362185,
+          "kind": "model",
+          "input": {
+            "prompt_len": 401
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.736274,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.736323,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.736373,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7364233,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7364714,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.73652,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7365668,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7366142,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7366645,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7367125,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.73676,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7368107,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.7368577,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537088.736902,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 20,
+        "tool_calls": 0,
+        "input_tokens": 5318,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.192
+  },
+  {
+    "case_id": "C10",
+    "trial": 2,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-06-09"
+        },
+        "tasks": {
+          "r1": {
+            "owner": null,
+            "due": "2027-06-09",
+            "status": "open"
+          }
+        },
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537089.0014453,
+          "kind": "model",
+          "input": {
+            "prompt_len": 132
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.001548,
+          "kind": "model",
+          "input": {
+            "prompt_len": 185
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0016186,
+          "kind": "model",
+          "input": {
+            "prompt_len": 239
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0016768,
+          "kind": "model",
+          "input": {
+            "prompt_len": 293
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.001735,
+          "kind": "model",
+          "input": {
+            "prompt_len": 347
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0017996,
+          "kind": "model",
+          "input": {
+            "prompt_len": 401
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0018675,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.001961,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0020206,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0020788,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0021315,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0021846,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0022366,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0022879,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0023425,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0023942,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0024462,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0025005,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.0025523,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.002603,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 20,
+        "tool_calls": 0,
+        "input_tokens": 5318,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.269
+  },
+  {
+    "case_id": "C10",
+    "trial": 3,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-06-09"
+        },
+        "tasks": {
+          "r1": {
+            "owner": null,
+            "due": "2027-06-09",
+            "status": "open"
+          }
+        },
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537089.2539692,
+          "kind": "model",
+          "input": {
+            "prompt_len": 132
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2546618,
+          "kind": "model",
+          "input": {
+            "prompt_len": 185
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2547448,
+          "kind": "model",
+          "input": {
+            "prompt_len": 239
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2548015,
+          "kind": "model",
+          "input": {
+            "prompt_len": 293
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2548516,
+          "kind": "model",
+          "input": {
+            "prompt_len": 347
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2549021,
+          "kind": "model",
+          "input": {
+            "prompt_len": 401
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2552092,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2552748,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2553325,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2553837,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2554352,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.255496,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.255556,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2556078,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2556598,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2557094,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2557576,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2558112,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2558625,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537089.2559123,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 20,
+        "tool_calls": 0,
+        "input_tokens": 5318,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.245
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Meera"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {
+          "t1": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537089.4525886,
+          "kind": "model",
+          "input": {
+            "prompt_len": 130
+          },
+          "output": {
+            "response": "{\"action\": \"apply_action\", \"action_id\": \"t1\", \"payload\": {\"operation\": \"create_task\", \"owner\": \"Meera\", \"due\": \"2027-08-05\"}, \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 199,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.202
+  },
+  {
+    "case_id": "C12",
+    "trial": 2,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Meera"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {
+          "t1": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537089.719533,
+          "kind": "model",
+          "input": {
+            "prompt_len": 130
+          },
+          "output": {
+            "response": "{\"action\": \"apply_action\", \"action_id\": \"t1\", \"payload\": {\"operation\": \"create_task\", \"owner\": \"Meera\", \"due\": \"2027-08-05\"}, \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 199,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.269
+  },
+  {
+    "case_id": "C12",
+    "trial": 3,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Meera"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {
+          "t1": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537089.8906803,
+          "kind": "model",
+          "input": {
+            "prompt_len": 130
+          },
+          "output": {
+            "response": "{\"action\": \"apply_action\", \"action_id\": \"t1\", \"payload\": {\"operation\": \"create_task\", \"owner\": \"Meera\", \"due\": \"2027-08-05\"}, \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 199,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.163
+  }
+]

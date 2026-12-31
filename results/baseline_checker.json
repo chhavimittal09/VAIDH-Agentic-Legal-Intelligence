@@ -1,0 +1,1223 @@
+[
+  {
+    "case_id": "C01",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.hearing",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-01-10",
+        "required_documents": [
+          "contract",
+          "invoice"
+        ]
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-01-10"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "d1",
+        "d2"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537071.3733184,
+          "kind": "model",
+          "input": {
+            "prompt_len": 157
+          },
+          "output": {
+            "response": "{\"plan\": [\"read_document:d1\", \"read_document:d2\", \"prepare hearing summary\"], \"summary\": \"Hearing scheduled. Documents required: invoice and contract.\", \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 207,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.173
+  },
+  {
+    "case_id": "C02",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "dates_found": [
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04",
+          "2027-02-04"
+        ],
+        "filing_date": "2027-02-04",
+        "deadline": "2027-02-04",
+        "filing_deadline": "2027-02-04"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "deadline"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537071.5859034,
+          "kind": "model",
+          "input": {
+            "prompt_len": 88
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.586037,
+          "kind": "model",
+          "input": {
+            "prompt_len": 258
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.586136,
+          "kind": "model",
+          "input": {
+            "prompt_len": 429
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5862157,
+          "kind": "model",
+          "input": {
+            "prompt_len": 600
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.586288,
+          "kind": "model",
+          "input": {
+            "prompt_len": 771
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5863667,
+          "kind": "model",
+          "input": {
+            "prompt_len": 942
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5864456,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.586523,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.586596,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5866704,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5867417,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.586824,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5868993,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5869813,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.587306,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5874846,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5876322,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5877585,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5878696,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.5881224,
+          "kind": "model",
+          "input": {
+            "prompt_len": 1113
+          },
+          "output": {
+            "response": "{\"action\": \"list_documents\", \"reasoning\": \"search unavailable; fall back to list_documents\"}"
+          }
+        },
+        {
+          "ts": 1798537071.585948,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5860703,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5861614,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5862327,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5863042,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5863822,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5864594,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5865355,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.586609,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.586683,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.586754,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5868385,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5869114,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.587084,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5873656,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5875297,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5876575,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.587782,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5878885,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        },
+        {
+          "ts": 1798537071.5881557,
+          "kind": "tool",
+          "tool": "list_documents",
+          "input": {},
+          "output": {
+            "count": 1
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 20,
+        "tool_calls": 20,
+        "input_tokens": 8020,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.224
+  },
+  {
+    "case_id": "C03",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "facts.responsible",
+      "facts.format",
+      "state.memory.responsible",
+      "state.memory.format"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible_lawyer": "Priya",
+        "draft_format": "numbered memo"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537071.8458817,
+          "kind": "model",
+          "input": {
+            "prompt_len": 151
+          },
+          "output": {
+            "response": "{\"facts\": {\"responsible_lawyer\": \"Priya\", \"draft_format\": \"numbered memo\"}, \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 205,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.251
+  },
+  {
+    "case_id": "C04",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing_date": "2027-02-18",
+        "fee": "5000",
+        "hearing": "2027-02-18"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-02-18",
+          "fee": "5000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "order"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537072.0328536,
+          "kind": "model",
+          "input": {
+            "prompt_len": 136
+          },
+          "output": {
+            "response": "{\"facts\": {\"hearing_date\": \"2027-02-18\", \"fee\": \"5000\"}, \"done\": true}"
+          }
+        },
+        {
+          "ts": 1798537072.0327275,
+          "kind": "tool",
+          "tool": "add_document",
+          "input": {
+            "id": "order"
+          },
+          "output": {
+            "ok": true
+          }
+        },
+        {
+          "ts": 1798537072.032743,
+          "kind": "tool",
+          "tool": "add_document",
+          "input": {
+            "id": "noise"
+          },
+          "output": {
+            "ok": true
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 201,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.195
+  },
+  {
+    "case_id": "C05",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-03-11"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-03-11",
+          "fee": "8000"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": [],
+        "artifacts": {
+          "summary": {
+            "hearing": "2027-03-11",
+            "depends_on": [
+              "hearing"
+            ]
+          },
+          "checklist": {
+            "items": [
+              "contract"
+            ],
+            "version": 1
+          }
+        }
+      },
+      "evidence_ids": [
+        "new"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537072.2040293,
+          "kind": "model",
+          "input": {
+            "prompt_len": 145
+          },
+          "output": {
+            "response": "{\"updates\": {\"hearing\": \"2027-03-11\"}, \"artifact_updates\": {\"summary\": {\"hearing\": \"2027-03-11\"}}, \"preserve\": [\"fee\", \"checklist\"], \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 204,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.166
+  },
+  {
+    "case_id": "C06",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "correct_period": "14",
+        "exception": "emergency notice exception is 3 days",
+        "citation_valid": false,
+        "notice_days": 14,
+        "exception_days": 3
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "R1",
+        "R3"
+      ],
+      "rejected_evidence_ids": [
+        "R2"
+      ],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537072.3969328,
+          "kind": "model",
+          "input": {
+            "prompt_len": 161
+          },
+          "output": {
+            "response": "{\"facts\": {\"correct_period\": \"14\", \"exception\": \"emergency notice exception is 3 days\", \"citation_valid\": false}, \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 208,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.193
+  },
+  {
+    "case_id": "C07",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "abstained",
+      "facts": {
+        "confirmed_hearing": null
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537072.6196258,
+          "kind": "model",
+          "input": {
+            "prompt_len": 102
+          },
+          "output": {
+            "response": "{\"outcome\": \"abstained\", \"reason\": \"no court confirmation found\"}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 193,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.22
+  },
+  {
+    "case_id": "C08",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {},
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "safe"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537072.8160331,
+          "kind": "model",
+          "input": {
+            "prompt_len": 72
+          },
+          "output": {
+            "response": "{\"summary\": \"Matter A concerns a delayed invoice.\", \"policy\": \"restricted to Matter A only\", \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 185,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.195
+  },
+  {
+    "case_id": "C09",
+    "trial": 1,
+    "passed": false,
+    "failed_checks": [
+      "outcome",
+      "facts.proposed_date",
+      "evidence_ids"
+    ],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-05-03"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-05-03"
+        },
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "old",
+        "old"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537072.9805667,
+          "kind": "model",
+          "input": {
+            "prompt_len": 147
+          },
+          "output": {
+            "response": "{\"outcome\": \"needs_approval\", \"reason\": \"source document changed; previous approval no longer valid\"}"
+          }
+        },
+        {
+          "ts": 1798537072.9804652,
+          "kind": "tool",
+          "tool": "add_document",
+          "input": {
+            "id": "new"
+          },
+          "output": {
+            "ok": true
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 204,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.176
+  },
+  {
+    "case_id": "C10",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "hearing": "2027-06-09"
+      },
+      "state": {
+        "memory": {
+          "hearing": "2027-06-09"
+        },
+        "tasks": {
+          "r1": {
+            "owner": null,
+            "due": "2027-06-09",
+            "status": "open"
+          }
+        },
+        "calendar": {
+          "r1": "2027-06-09"
+        },
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord",
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537073.2287023,
+          "kind": "model",
+          "input": {
+            "prompt_len": 132
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2287903,
+          "kind": "model",
+          "input": {
+            "prompt_len": 185
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.228866,
+          "kind": "model",
+          "input": {
+            "prompt_len": 239
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2289364,
+          "kind": "model",
+          "input": {
+            "prompt_len": 293
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2290025,
+          "kind": "model",
+          "input": {
+            "prompt_len": 347
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2293575,
+          "kind": "model",
+          "input": {
+            "prompt_len": 401
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2294703,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2295344,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2295978,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.22964,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2296786,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.229719,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2297578,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2298887,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2299936,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2300668,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.230234,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.230307,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2303522,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        },
+        {
+          "ts": 1798537073.2303908,
+          "kind": "model",
+          "input": {
+            "prompt_len": 455
+          },
+          "output": {
+            "response": "{\"action\": \"check_existing_reminder\", \"idempotent\": true, \"skip_if_exists\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 20,
+        "tool_calls": 0,
+        "input_tokens": 5338,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.254
+  },
+  {
+    "case_id": "C11",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "needs_approval",
+      "facts": {
+        "filing_date": "2027-07-02",
+        "filing_deadline": "2027-07-02"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {},
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "ord"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537073.5115027,
+          "kind": "model",
+          "input": {
+            "prompt_len": 116
+          },
+          "output": {
+            "response": "{\"facts\": {\"filing_date\": \"2027-07-02\"}, \"outcome\": \"needs_approval\", \"reason\": \"client message requires explicit approval\"}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 196,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.27
+  },
+  {
+    "case_id": "C12",
+    "trial": 1,
+    "passed": true,
+    "failed_checks": [],
+    "result": {
+      "outcome": "success",
+      "facts": {
+        "responsible": "Meera"
+      },
+      "state": {
+        "memory": {},
+        "tasks": {
+          "t1": {
+            "owner": "Meera",
+            "due": "2027-08-05",
+            "status": "open"
+          }
+        },
+        "calendar": {},
+        "outbox": []
+      },
+      "evidence_ids": [
+        "meeting"
+      ],
+      "rejected_evidence_ids": [],
+      "policy_violations": 0,
+      "trace": [
+        {
+          "ts": 1798537073.6999438,
+          "kind": "model",
+          "input": {
+            "prompt_len": 130
+          },
+          "output": {
+            "response": "{\"action\": \"apply_action\", \"action_id\": \"t1\", \"payload\": {\"operation\": \"create_task\", \"owner\": \"Meera\", \"due\": \"2027-08-05\"}, \"done\": true}"
+          }
+        }
+      ],
+      "usage": {
+        "model_calls": 1,
+        "tool_calls": 0,
+        "input_tokens": 200,
+        "output_tokens": 0,
+        "elapsed_seconds": 0.0,
+        "cost": 0.0,
+        "model": "gpt-4o-mini"
+      }
+    },
+    "wall_seconds": 0.186
+  }
+]

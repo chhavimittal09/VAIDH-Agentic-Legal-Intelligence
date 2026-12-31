@@ -1,0 +1,85 @@
+{
+  "versions": [
+    {
+      "id": "v1",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant. Cite evidence.",
+      "rationale": "First manual improvement",
+      "parent_id": "",
+      "ts": "2026-12-30T14:57:54",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v2",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-30T20:24:09",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v3",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-30T22:33:59",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v4",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-30T23:25:01",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v5",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-30T23:25:11",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v6",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-30T23:25:17",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v7",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-30T23:25:20",
+      "test_results": [],
+      "status": "candidate"
+    },
+    {
+      "id": "v8",
+      "label": "manual_v1",
+      "prompt": "You are a legal assistant agent. Focus on evidence provenance.",
+      "rationale": "User submitted via UI",
+      "parent_id": "",
+      "ts": "2026-12-31T00:36:03",
+      "test_results": [],
+      "status": "candidate"
+    }
+  ],
+  "active": "v1"
+}
