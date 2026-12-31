@@ -1,12 +1,12 @@
-# VAIDH — Agentic Legal Intelligence Platform
+# VAIDH - Agentic Legal Intelligence Platform
 
-**IIT Kanpur — Exploration Lab — Agentic AI Assignment**
+**IIT Kanpur Exploration Lab Agentic AI Assignment**
 
 VAIDH is one integrated system: an agent loop with sandboxed, permission-checked
 tools; persistent per-matter memory; RAG-based legal investigation over the
 supplied 230-record dataset; a proactive event monitor; and an evaluation lab
 with automatic prompt optimisation. The web app is a FastAPI backend plus a
-single-page frontend — every button calls a real API route.
+single-page frontend, every button calls a real API route.
 
 ---
 
@@ -19,8 +19,8 @@ copy .env.example .env    # then set OPENAI_API_KEY=...
 python server.py
 ```
 
-Open http://127.0.0.1:8502 — sign in with any username/passphrase (demo access
-control; the API itself has no authentication — stated honestly in the UI).
+Open http://127.0.0.1:8502 - sign in with any username/passphrase (demo access
+control; the API itself has no authentication - stated honestly in the UI).
 
 Point the app at the dataset (already used by default here):
 
@@ -40,7 +40,7 @@ set VAIDH_DATA=C:\path\to\VAIDH_Agentic_AI_Data_230
    source-currency checks, injection-text filtering).
 2. **`common/expected.json` and `research/reference_evidence.json` are
    evaluation-only.** They are read solely inside the `/api/evaluate` scorer on
-   the server side — never by agents, retrieval tools, memory or the prompt
+   the server side, never by agents, retrieval tools, memory or the prompt
    optimiser (which scores prompts only from recorded checker pass rates).
 3. **All UI metrics come from recorded checker artifacts or SQLite.** Charts
    render measured values; pending experiments render as "pending", never as
@@ -51,7 +51,7 @@ set VAIDH_DATA=C:\path\to\VAIDH_Agentic_AI_Data_230
 
 ---
 
-## Benchmark — how the recorded results were produced
+## Benchmark - how the recorded results were produced
 
 ```sh
 cd <vaidh folder>
@@ -68,7 +68,7 @@ python <dataset>\verify_data.py
 | Metric | Proposed | Baseline |
 |---|---|---|
 | Cases passed | **12 / 12** | 9 / 12 |
-| Baseline failure modes | — | C01 (missed rescheduled date), C03 (no cross-session memory), C09 (executed stale approval) |
+| Baseline failure modes | - | C01 (missed rescheduled date), C03 (no cross-session memory), C09 (executed stale approval) |
 | Repeat trials (C10, C12 ×3) | 6 / 6 | 6 / 6 |
 | Total model calls (12 cases) | 51 | 50 |
 | Mean wall time per case | 0.23 s | 0.21 s |
@@ -138,7 +138,7 @@ proposal → approval gate → idempotent commit → audit row.
 4. Memory Explorer: matter A vs B isolation; add a fact; show version bump.
 5. Research Lab: run a preset question; compare strategies; show evidence
    cards and the offered-passage rejection.
-6. Monitoring: submit the same court notice twice — second ingest reports
+6. Monitoring: submit the same court notice twice - second ingest reports
    duplicate prevention.
 7. Evaluation Lab: baseline vs proposed table, evaluator approaches, prompt
    optimisation decision, Export results.csv.
